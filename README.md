@@ -18,15 +18,18 @@ In this activity, students will:
 - [MATLAB](https://www.mathworks.com/products/matlab.html)
 
 **Other Materials**
-- Printed Activity Handout
+- Printed activity handout ("EEG_Classification_Activity_Handout.pdf")
 - Colored markers or pens
 
 ## Instructions
-1. Open the Live Script titled: "EEG_Classification_Activity.mlx".
-2. Review introductory material on EEG data included in the Live Script.
-3. Instruct students to complete the activity handout ("EEG_Classification_Activity_Handout.pdf") and practice classifying EEG signals by hand (Part 1 of the Live Script). Once students have completed the activity, have students pair up or group up to discuss similarities or differences in how they classified the EEG signals.
-4. Guide students through Parts 2 and 3. Students will practice building, testing, and evaluating a simple machine learning model to classify EEG data in MATLAB.
-5. Guide students through the discussion (Part 4) to compare and contrast human labeling versus machine learning classification.
+1. Download or clone the contents of this repository OR click "Open in MATLAB Online".
+2. Open the "EEG_Activity_Instructor_Guide.pdf" and follow the step-by-step instructions. A quick overview:
+- Review the background information in the science primer section of the instructor guide with students.
+- Instruct students to complete the activity handout ("EEG_Classification_Activity_Handout.pdf") and practice classifying EEG signals by hand. 
+- Instruct students to open the Live Script titled: "EEG_Classification_Activity.mlx" in MATLAB and follow the guided activity instructions.
+- Guide students through Parts 1-4: students will practice building, testing, and evaluating a simple machine learning model to classify EEG data in MATLAB and compare the results to the predictions they made on the handout.
+- If time permits, guide students through Part 5: students will go head to head with the computer in classifying single seconds of EEG data.
+3. Guide students through a discussion to reflect on the use of machine learning algorithms for data classifcation (and beyond!) and the applications of EEG data.
 
 ## License
 
